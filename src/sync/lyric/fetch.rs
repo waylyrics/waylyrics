@@ -106,7 +106,7 @@ pub async fn fetch_lyric(track_meta: &TrackMeta, window: &app::Window) -> Result
         .get()
         .expect("lyric providers should be initialized");
 
-    results.sort_by_key(|(_, _, weight)| *weight);
+    results.sort_by_key(|(_, weight, _)| *weight);
 
     for (song_id, weight, platform_idx) in results {
         let provider = &providers[platform_idx];
