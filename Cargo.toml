@@ -30,7 +30,7 @@ incremental = true
 lto = "off"
 
 [dependencies]
-mimalloc = { version = "0.1.52", optional = true, default-features = false }
+mimalloc = { version = "3.7.3", optional = true, default-features = false }
 
 # serializing
 toml = "1.1.2"
