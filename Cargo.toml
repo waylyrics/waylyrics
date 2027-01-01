@@ -92,7 +92,7 @@ reqwest = { version = "0.13.4", features = ["json"] }
 async-channel = { version = "2.5.0" }
 
 # i18n
-gettext-rs = { version = "0.8.0", features = [
+gettext-rs = { version = "0.9.0", features = [
     "gettext-system",
 ], optional = true }
 sys-locale = { version = "0.3.2", optional = true }
